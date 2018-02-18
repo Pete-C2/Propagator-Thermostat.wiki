@@ -9,3 +9,5 @@ The circuit is quite simple - see the datasheet https://datasheets.maximintegrat
 
 Power the circuit from the 3.3V rail - definitely avoid the 5V rail as that is too high for the IC.  
 Add a 100nF capacitor across the power pins of each IC and you should be good to go.
+
+The relay drive will depend on how you control the heater - the fault on my propagator was a failure to read temperature, but the relay control was fine so I wired the output to a transistor on the propagator to re-use the relay on that.
